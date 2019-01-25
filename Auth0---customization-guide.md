@@ -98,6 +98,6 @@ Once the tenant is created on Auth0 and everything is ready to use. Go to the **
 
 6. Save your changes by clicking the Save button. 
 
-5. Add a favicon if necessary. If you're using a custom favicon on your project. Added to the Auth0 Hosted pages too. Just include `<link>` with the favicon specifications on the HTML `<head>`.
+5. Add a favicon if necessary. If you're using a custom favicon on your project. Remember to include it on the Auth0 Hosted pages too. Just add a `<link>` with the favicon specifications on the HTML `<head>`.
 
 6. Repeat all of these steps for the **Password Reset Page**. 
