@@ -98,4 +98,4 @@ Here is the code to replace:
 
 ```
 
-**Important** Remember to edit the color, font-family, borders, and font-sizes to match the design of your project.
+**Important** Remember to edit the color, font-family, borders, and font-sizes to match your design.
