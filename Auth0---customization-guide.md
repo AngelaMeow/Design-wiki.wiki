@@ -1,18 +1,18 @@
 ## How do I know when to use this customization guide?
 
-The answer is simple. When you're going to use the **Auth0 Hosted Pages** for authentication in a project. Those pages include: Login and Password reset. Knowing this, follow the steps listed below to customize it according to your project's UI. 
+The answer is simple. If you're going to use the **Auth0 Hosted Pages** for authentication in a project you can use this guide. Those pages include: Login and Password reset. Knowing this, follow the steps listed below to customize it according to your project's UI. 
 
-On the other side, if you need a more customized authentication process. Please go to read the [Auth0 documentation for custom user interface](https://auth0.com/docs/libraries/when-to-use-lock#custom-user-interface).
+On the other side, if you need a different template and you can't use the one Auth0 provides. Please go to read the [Auth0 documentation for custom user interface](https://auth0.com/docs/libraries/when-to-use-lock#custom-user-interface).
 
 
 ## Getting Started with the customization
 
 Auth0 offers a few theming options to edit [check them here](https://auth0.com/docs/libraries/lock/v11/configuration#theming-options). You'll be able to change **logo**, **Primary color**, **Auth button** and **Auth button label**. But for **Auth button** the properties enabled to customized are basically just colors. 
 
-To customize more the Login page to your design I have created some styles that override the default Auth0 theme and provides more flexibility for us. And this is what comes up next. 
+To fully customize the Login according to your design, I have created some styles that override the default Auth0 theme and provides more flexibility. And this is what comes up next. 
 
 
-## More advanced theming 
+## Full customization 
 
 Once the tenant is created on Auth0 and everything is ready to use. Go to the **Auth0** portal and follow these steps: 
 
