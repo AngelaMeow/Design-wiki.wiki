@@ -6,13 +6,13 @@ Now, check out these beauties:
 
 #### Template 1 
 
-![]()
+![Template 1](https://i.imgur.com/44zh2Yu.jpg)
 
-Description here...
+Here is the code to replace:
 
 ```css
 
-    /* Font Family */
+    /* Font family */
     .auth0-lock.auth0-lock {
       font-family: 'Your-font-family', sans-serif !important;
     }
@@ -20,7 +20,7 @@ Description here...
     /* Page background */
     .auth0-lock.auth0-lock .auth0-lock-overlay {
       background: transparent!important;
-      background-image: url('https://i.imgur.com/zOWBAba.jpghttps://picsum.photos/g/800')!important;
+      background-image: url('https://i.imgur.com/a6jDwdh.png')!important;
       background-size: cover!important;
     }
 
@@ -34,7 +34,7 @@ Description here...
       height: 50px !important;
     }
 
-    /* Login box styles */
+    /* Login widget */
     .content, .auth0-lock.auth0-lock .auth0-lock-widget {
       width: 50vw !important;
       min-width: 310px!important;
@@ -68,7 +68,7 @@ Description here...
       height: 60px !important;
     }
 
-    /* Messages */
+    /* Messages - (Error & Success shared styles) */
     .auth0-lock.auth0-lock .auth0-global-message {
       width: 300px;
       margin: 20px auto 0;
@@ -79,33 +79,23 @@ Description here...
 
     /* Error message */
     .auth0-lock.auth0-lock .auth0-global-message.auth0-global-message-error {
-      background: #F7E8E8!important;
-      border: 1px solid #EDC6C6!important;
-      color: #891615!important;
+      background: mistyrose!important;
+      border: 1px solid darksalmon!important;
+      color: darkred!important;
     }
 
     /* Success message */
     .auth0-lock.auth0-lock .auth0-global-message.auth0-global-message-success {
-      background: #E8F0E9!important;
-      border: 1px solid #C6DBC9!important;
-      color: #1B702A!important;
+      background: honeydew!important;
+      border: 1px solid mediumaquamarine!important;
+      color: seagreen!important;
     }
 
-    /* Auth0 Button */
+    /* Auth0 Powered by - Button */
     .auth0-lock.auth0-lock .auth0-lock-badge-bottom {
-      background: rgba(0,0,0,0.35)!important;
+      background: rgba(0,0,0,0.5)!important;
     }
 
 ```
 
-#### Template 2 
-
-![]()
-
-Description here...
-
-```css
-
-/* CSS Here */
-
-```
+**Important** Remember to edit the color, font-family, borders, and font-sizes to match the design of your project.
