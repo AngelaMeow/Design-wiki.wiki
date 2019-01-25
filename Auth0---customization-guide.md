@@ -28,7 +28,7 @@ Once the tenant is created on Auth0 and everything is ready to use. Go to the **
 
 ![Default Template - HTML editor](https://i.imgur.com/ox4xLET.png)
 
-4. Open a `<style>` tag inside the `<head>` of the html and paste the styles that we're providing you here: 
+4. Open a `<style>` tag inside the `<head>` of the HTML and paste the styles that we're providing you here: 
 
 ```css
     /* Font family */
@@ -44,12 +44,12 @@ Once the tenant is created on Auth0 and everything is ready to use. Go to the **
     /* Logo size */
     .auth0-lock.auth0-lock .auth0-lock-header-logo {
       height: auto!important;
-      width: auto!important;
+      width: 100%!important;
     }
 
     /* Login widget */
     .content, .auth0-lock.auth0-lock .auth0-lock-widget {
-      width: inherit!important;
+      width: 360px!important;
     }
     .auth0-lock.auth0-lock.auth0-lock-opened .auth0-lock-widget {
       box-shadow: none!important;
