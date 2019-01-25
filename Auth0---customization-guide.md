@@ -24,7 +24,7 @@ Once the tenant is created on Auth0 and everything is ready to use. Go to the **
 
 ![Customize login switch](https://i.imgur.com/VSEk3bu.png)
 
-3. Once you have completed step 2, the HTML editor is able to start editing the CSS. Make sure you're in the HTML tab. The Preview tab will allow you to see how your style is looking on the login page.
+3. Once you have completed step 2, the HTML editor is able to start editing the CSS. Make sure you're in the HTML tab. The Preview tab will allow you to see your styles applied to the login page. 
 
 ![Default Template - HTML editor](https://i.imgur.com/ox4xLET.png)
 
