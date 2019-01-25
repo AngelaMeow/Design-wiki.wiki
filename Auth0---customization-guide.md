@@ -93,3 +93,5 @@ Once the tenant is created on Auth0 and everything is ready to use. Go to the **
       background: rgba(0,0,0,0.5)!important;
     }
 ```
+
+**Important:** These styles are just a base you can edit the properties to adapt them to your projects branding or UI. Switch between the HTML and Preview tabs to see how your changes look in the HTML rendered. 
