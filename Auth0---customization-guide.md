@@ -1,6 +1,6 @@
 ## How do I know when to use this customization guide?
 
-The answer is simple. When in your project you're going to use the **Auth0 Hosted Pages** for authentication. Those pages are: Login and Password reset. Knowing this, follow the instructions to customize it according to your project's UI. 
+The answer is simple. When you're going to use the **Auth0 Hosted Pages** for authentication in a project. Those pages include: Login and Password reset. Knowing this, follow the steps listed below to customize it according to your project's UI. 
 
 On the other side, if you need a more customized authentication process. Please go to read the [Auth0 documentation for custom user interface](https://auth0.com/docs/libraries/when-to-use-lock#custom-user-interface).
 
