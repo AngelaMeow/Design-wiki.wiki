@@ -28,10 +28,9 @@ Once the tenant is created on Auth0 and everything is ready to use. Go to the **
 
 ![Default Template - HTML editor](https://i.imgur.com/ox4xLET.png)
 
-4. Paste the styles that we're providing you here: 
+4. Open a `<style>` tag inside the `<head>` of the html and paste the styles that we're providing you here: 
 
 ```css
-<style>
     /* Font family */
     .auth0-lock.auth0-lock {
       font-family: 'Font-family-name', sans-serif !important;
@@ -93,5 +92,4 @@ Once the tenant is created on Auth0 and everything is ready to use. Go to the **
     .auth0-lock.auth0-lock .auth0-lock-badge-bottom {
       background: rgba(0,0,0,0.5)!important;
     }
-  </style>
 ```
