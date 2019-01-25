@@ -20,7 +20,7 @@ Here is the code to replace:
     /* Page background */
     .auth0-lock.auth0-lock .auth0-lock-overlay {
       background: transparent!important;
-      background-image: url('https://i.imgur.com/a6jDwdh.png')!important;
+      background-image: url('../image.png')!important;
       background-size: cover!important;
     }
 
