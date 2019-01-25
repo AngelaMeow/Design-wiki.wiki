@@ -30,7 +30,7 @@ Once the tenant is created on Auth0 and everything is ready to use. Go to the **
 
 4. Paste the styles that we're providing you here: 
 
-```
+```css
 <style>
     /* Font specification */
     .auth0-lock.auth0-lock {
