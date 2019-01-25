@@ -17,6 +17,6 @@ To adapt the Login page properly to your design I have created some styles that 
 Once the tenant is created on Auth0 and everything is ready to use. Go to the **Auth0** portal and follow these steps: 
 
 1. Turn on the **Customize login** switch. By default is going to turn off, So make sure to click it, when it's on the background turns green (see the image below) and in that way, you can follow with the following steps.
-[Customize login switch](https://imgur.com/a/rxrXMJ4)
+![Customize login switch](https://imgur.com/a/rxrXMJ4)
 
 2. 
