@@ -9,10 +9,10 @@ On the other side, if you need a more customized authentication process. Please 
 
 Auth0 offers a few theming options to edit [check them here](https://auth0.com/docs/libraries/lock/v11/configuration#theming-options). You'll be able to change **logo**, **Primary color**, **Auth button** and **Auth button label**. But for **Auth button** the properties enabled to customized are basically just colors. 
 
-To adapt the Login page properly to your design I have created some styles that override the default Auth0 theme and provides more flexibility for us. And this is what comes up next. 
+To customize more the Login page to your design I have created some styles that override the default Auth0 theme and provides more flexibility for us. And this is what comes up next. 
 
 
-## More advance theming 
+## More advanced theming 
 
 Once the tenant is created on Auth0 and everything is ready to use. Go to the **Auth0** portal and follow these steps: 
 
