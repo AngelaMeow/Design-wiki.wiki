@@ -16,17 +16,21 @@ To fully customize the Login according to your design, I have created some style
 
 Once the tenant is created on Auth0 and everything is ready to use. Go to the **Auth0** portal and follow these steps: 
 
+
 1. Go to **Hosted Pages** is one of the options on the sidebar when you enter to your Auth0 tenant.
 
 ![Hosted Pages Section on Sidebar](https://i.imgur.com/MSDxcjJ.png)
+
 
 2. Turn on the **Customize login** switch. By default is going to turn off, So make sure to click it, when it's on the background turns green (see the image below) and in that way, you can follow with the following steps.
 
 ![Customize login switch](https://i.imgur.com/VSEk3bu.png)
 
+
 3. Once you have completed step 2, the HTML editor is able to start editing the CSS. Make sure you're in the HTML tab. The Preview tab will allow you to see your styles applied to the login page. 
 
 ![Default Template - HTML editor](https://i.imgur.com/ox4xLET.png)
+
 
 4. Open a `<style>` tag inside the `<head>` of the HTML and paste the styles that we're providing you here: 
 
@@ -94,9 +98,9 @@ Once the tenant is created on Auth0 and everything is ready to use. Go to the **
     }
 ```
 
-**Important:** These styles are just a base you can edit the properties to adapt them to your projects branding or UI. Switch between the HTML and Preview tabs to see how your changes look in the HTML rendered. 
+**Important:** These styles are just a base. Feel free to edit and/or add more properties to match your UI. Each selector is labeled with a comment so you can know in advance what are you editing.
 
-6. Save your changes by clicking the Save button. 
+6. Save your changes by clicking the Save button. Switch between the HTML and Preview tabs to see how your changes look in the HTML rendered.
 
 5. Add a favicon if necessary. If you're using a custom favicon on your project. Remember to include it on the Auth0 Hosted pages too. Just add a `<link>` with the favicon specifications on the HTML `<head>`.
 
