@@ -1,6 +1,6 @@
 # Design-wiki 
 
-Find guidance or tips to complete design-development related tasks.
+Find guidance and tips to complete design/development related tasks.
 
 This wiki is in process of documentation. Soon there will be more resources and articles. So stay tuned!
 
