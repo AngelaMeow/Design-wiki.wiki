@@ -100,8 +100,8 @@ Once the tenant is created on Auth0 and everything is ready to use. Go to the **
 
 **Important:** These styles are just a base. Feel free to edit and/or add more properties to match your UI. Each selector is labeled with a comment so you can know in advance what are you editing.
 
-6. Save your changes by clicking the Save button. Switch between the HTML and Preview tabs to see how your changes look in the HTML rendered.
+6. Save your changes by clicking the **Save button**. Switch between the **HTML** and **Preview** tabs to see how your changes look in the HTML rendered.
 
-5. Add a favicon if necessary. If you're using a custom favicon on your project. Remember to include it on the Auth0 Hosted pages too. Just add a `<link>` with the favicon specifications on the HTML `<head>`.
+5. Add a **favicon** if necessary. If you're using a custom favicon on your project. Remember to include it on the Auth0 Hosted pages too. Just add a `<link>` with the favicon specifications on the HTML `<head>`.
 
 6. Repeat all of these steps for the **Password Reset Page**. 
