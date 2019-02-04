@@ -1,9 +1,13 @@
-Welcome to the Design-wiki!
+#Design-wiki 
+
+Find guidance or tips to complete design-development related tasks.
+
+This wiki is in process of documentation. Soon there will be more resources and articles. So stay tuned!
 
 ## Table of contents 
 
-- [Login - customization guide](https://github.com/AngelaMeow/Design-wiki/wiki/Auth0---customization-guide)
-- [Login - templates](https://github.com/AngelaMeow/Design-wiki/wiki/Auth0-Login-templates)
+- [Auth0 Login - customization guide](https://github.com/AngelaMeow/Design-wiki/wiki/Auth0---customization-guide)
+- [Auth0 Login - templates](https://github.com/AngelaMeow/Design-wiki/wiki/Auth0-Login-templates)
  
  
 ## Authors 
