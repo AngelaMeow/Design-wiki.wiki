@@ -24,7 +24,7 @@ Then you can change more specific properties like borders,  font-related propert
 
 ![Auth0 with full customization](https://i.imgur.com/L8HZuCQ.png)
 
-To apply a Full customization read this [Guide](https://auth0.com/docs/libraries/lock/v11/configuration#theming-options). 
+To apply a Full customization read this [Guide](Auth0---Full-customization-guide). 
 __________________
 
 *If you need a different template and you can't use the one Auth0 or we're providing. Please go to read the [Auth0 documentation for custom user interface](https://auth0.com/docs/libraries/when-to-use-lock#custom-user-interface).*
