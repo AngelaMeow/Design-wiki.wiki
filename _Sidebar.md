@@ -1,5 +1,5 @@
 # Design Wiki
-[Table of Contents](Home)
+[Welcome](Home)
 
 # Auth0 Customization
 
