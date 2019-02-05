@@ -1,4 +1,4 @@
-## Introduction
+## Overview
 
 **Many clients would like their brand identity to be expressed on the login page for their application.** It creates a more professional and cohesive impression on their end users. But a full custom login page takes time and effort that might be better spent on delivering features that enable someone to **DO** something that they can't do today. Login doesn't enable users to do very much unless there are features available.
 
