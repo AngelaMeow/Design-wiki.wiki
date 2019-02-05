@@ -7,5 +7,5 @@
 
 [Auth0 Full customization guide](Auth0---Full-customization-guide)
 
-[Auth0 Templates](Auth0 Templates)
+[Auth0 Templates](Auth0-Login-templates)
 
