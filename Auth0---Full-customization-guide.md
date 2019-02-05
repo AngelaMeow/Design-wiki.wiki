@@ -2,20 +2,19 @@ To fully customize the Login according to your design, I have created some style
 
 Once the tenant is created on Auth0 and everything is ready to use. Go to the **Auth0** portal and follow these steps: 
 
-1. Go to **Hosted Pages** is one of the options on the sidebar when you enter to your Auth0 tenant.
+1. Go to **Hosted Pages** is one of the options on the sidebar when you enter to your Auth0 tenant (see figure 1).
 
 ![Hosted Pages Section on Sidebar](https://i.imgur.com/MSDxcjJ.png)
+*Figure 1* - Hosted Pages Section on Sidebar.
 
 
-2. Turn on the **Customize login** switch. By default the switch will be off, So make sure to click it, when it's on the background turns green (see the image below) and continue with the next step.
+2. Turn on the **Customize login** switch. By default the switch will be off, So make sure to click it, when it's on the background turns green (see figure 2). Once the switch is on the HTML editor will be enabled to edit (see figure 3). So continue with the next step.
 
 ![Customize login switch](https://i.imgur.com/VSEk3bu.png)
-
-
-3. Once you have completed step 2, the HTML editor is able to start editing the CSS. Make sure you're in the HTML tab. The Preview tab will allow you to see your styles applied to the login page. 
+*Figure 2* - Switch On.
 
 ![Default Template - HTML editor](https://i.imgur.com/ox4xLET.png)
-
+*Figure 3* - Make sure you're in the HTML tab. The Preview tab will allow you to see your styles applied to the login page.
 
 4. Open a `<style>` tag inside the `<head>` of the HTML and paste the styles that we're providing you here: 
 
