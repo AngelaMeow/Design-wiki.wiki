@@ -4,12 +4,12 @@
 
 **Auth0** provides a complete service of login infrastructure to authenticate users into our app. So the options for a client are:
 
-### 1.Use Auth0 completely as it is. 
+### 1. Use Auth0 completely as it is. 
 
 ![Auth0 without customization](https://i.imgur.com/QrvxWoG.png)
 
 
-### 2.Use Auth0 themes
+### 2. Use Auth0 themes
 
 You'll be able to change the **logo**, **primary color**, **Auth button** and **Auth button label**. But for Auth button the only property enabled to customize is just background-color.
 
@@ -18,7 +18,7 @@ You'll be able to change the **logo**, **primary color**, **Auth button** and **
 [Use Auth0 theme](https://auth0.com/docs/libraries/lock/v11/configuration#theming-options).
 
 
-### 3.Fully customize the login according to your design. 
+### 3. Fully customize the login according to your design. 
 
 Then you can change more specific properties like borders,  font-related properties, padding, margins, and every CSS property that you can add as a Style.
 
