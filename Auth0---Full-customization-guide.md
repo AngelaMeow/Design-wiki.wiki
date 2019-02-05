@@ -7,7 +7,7 @@ Once the tenant is created on Auth0 and everything is ready to use. Go to the **
 ![Hosted Pages Section on Sidebar](https://i.imgur.com/MSDxcjJ.png)
 
 
-2. Turn on the **Customize login** switch. By default the switch will be off, So make sure to click it, when it's on the background turns green (see the image below) and in that way, you can follow with the following steps.
+2. Turn on the **Customize login** switch. By default the switch will be off, So make sure to click it, when it's on the background turns green (see the image below) and continue with the next step.
 
 ![Customize login switch](https://i.imgur.com/VSEk3bu.png)
 
