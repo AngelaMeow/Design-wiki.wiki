@@ -3,7 +3,7 @@
 
 # Auth0 Customization
 
-[Overview](Auth0 Customization)
+[Overview](Auth0--customization)
 
 [Auth0 Full customization guide](Auth0 Full customization guide)
 
