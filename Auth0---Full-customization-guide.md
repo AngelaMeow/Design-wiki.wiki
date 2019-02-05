@@ -1,13 +1,6 @@
-
-## Guide to Full customization
-
 To fully customize the Login according to your design, I have created some styles that override the default Auth0 theme and provides more flexibility. And this is what comes up next. 
 
-
-## Full customization 
-
 Once the tenant is created on Auth0 and everything is ready to use. Go to the **Auth0** portal and follow these steps: 
-
 
 1. Go to **Hosted Pages** is one of the options on the sidebar when you enter to your Auth0 tenant.
 
