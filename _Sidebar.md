@@ -1,10 +1,10 @@
-# Overview
-[Design Wiki](Home)
+# Design Wiki
+[Table of Contents](Home)
 
 # Auth0 Customization
-[Auth0](Interfaces)
+[Overview](Auth0 Customization)
 
-[Auth0](XML-specification)
+[Auth0 Full customization guide](Auth0 Full customization guide)
 
-[Auth0](Test_create-tool)
+[Auth0 Templates](Auth0 Templates)
 
